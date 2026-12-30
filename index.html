@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#17232b"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg"><title>Warung Kita 3D</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="brand">🏮 <span><b>WARUNG KITA</b><small>Pasar Malam Cooking Adventure</small></span></div><div class="hud"><span>💰 <b id="cash">RM 120</b></span><span>⭐ <b id="rep">0</b></span><button id="pause">Ⅱ</button></div></header>
+<main><section class="scene-wrap"><canvas id="game" aria-label="Isometric 3D-style cooking game"></canvas><div class="scene-tag">GEORGE TOWN NIGHT MARKET <span id="day">DAY 1</span></div><div class="scene-help" id="hint">Move with WASD / arrows or the touch pad. Walk to a station and tap INTERACT.</div><div class="mobile-controls"><div class="dpad"><button data-move="up">▲</button><div><button data-move="left">◀</button><button data-move="down">▼</button><button data-move="right">▶</button></div></div><button id="action" class="action">INTERACT</button></div></section>
+<section class="game-ui"><div class="rowtop"><div><b id="status">Your stall is ready!</b><small id="substatus">Open the stall to welcome customers.</small></div><button id="open" class="primary">🏮 Open stall</button></div>
+<div class="tabs"><button class="tab active" data-tab="orders">Orders <i id="orderNum">0</i></button><button class="tab" data-tab="recipes">Recipes</button><button class="tab" data-tab="upgrades">Upgrades</button></div>
+<div id="orders" class="tabbody active"><div id="orderList" class="orders empty">No orders yet. Open your stall to start the dinner rush!</div></div>
+<div id="recipes" class="tabbody"><div class="recipe-grid" id="recipeList"></div></div>
+<div id="upgrades" class="tabbody"><div id="upgradeList" class="upgrade-grid"></div></div>
+<div class="inventory"><b>🧺 Carrying:</b> <span id="carry">Nothing</span><button id="drop">Clear hands</button></div>
+</section></main>
+<div class="toast" id="toast"></div><div class="overlay hidden" id="overlay"><div class="modal"><div style="font-size:42px">⏸️</div><h2>Game paused</h2><p>Take a breather. Your kitchen is waiting.</p><button id="resume" class="primary">Resume</button></div></div>
+<footer>🇲🇾 Original game prototype · WASD / arrow keys · Touch-friendly · Autosaves on this device</footer>
+<script src="game.js"></script></body></html>

@@ -1,0 +1,9 @@
+{
+  "name": "Warung Kita 3D",
+  "short_name": "Warung Kita",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3eee5",
+  "theme_color": "#17232b",
+  "description": "A Malaysian night market cooking adventure."
+}
